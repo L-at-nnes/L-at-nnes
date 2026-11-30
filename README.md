@@ -34,6 +34,7 @@
 
 | Repo | Commit | Date |
 |---|---|---|
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [fix(test): skip the real audio device test when no output...](https://github.com/L-at-nnes/Voxpad/commit/1b3dcbe69fd84a25b63d5ee3d9779cbebecbd8c8) | 2026-11-29 |
 | [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [docs: point the ci badge and contributing links at main a...](https://github.com/L-at-nnes/Voxpad/commit/023d4036859e1d423db5d4da3d5d3c8321800bbf) | 2026-11-27 |
 | [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [ci(release): run the rust tests before publishing a release](https://github.com/L-at-nnes/Voxpad/commit/d18320b2ee945fa4d2e214f13c3118aa2f456175) | 2026-11-27 |
 | [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [ci: run the ci workflow on pushes to main instead of master](https://github.com/L-at-nnes/Voxpad/commit/d14ffceeb576dc56fed24eefcc658b61106fa53c) | 2026-11-27 |
@@ -43,7 +44,6 @@
 | [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [feat(store): make play all a toggle that cuts playback an...](https://github.com/L-at-nnes/Voxpad/commit/55e6685e6a74458973058509590c53dec6a55acf) | 2026-11-27 |
 | [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [chore(release): bump version to 0.3.3](https://github.com/L-at-nnes/Voxpad/commit/7254d3dd6739ef29cf46f3400c81b3e24401e102) | 2026-11-27 |
 | [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [docs: refresh screenshots and add the play all one](https://github.com/L-at-nnes/Voxpad/commit/73080c1c23c2b0052203af074130e602aba9c844) | 2026-11-27 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [docs: document play all, tag and board moves, cover thumb...](https://github.com/L-at-nnes/Voxpad/commit/4955c3547658d608acc322a8eece6d0d70fc843e) | 2026-11-27 |
 
 </div>
 <!-- recent_commits ends -->

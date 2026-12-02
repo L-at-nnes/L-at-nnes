@@ -34,16 +34,16 @@
 
 | Repo | Commit | Date |
 |---|---|---|
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [fix(test): skip the real audio device test when no output...](https://github.com/L-at-nnes/Voxpad/commit/1b3dcbe69fd84a25b63d5ee3d9779cbebecbd8c8) | 2026-11-29 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [docs: point the ci badge and contributing links at main a...](https://github.com/L-at-nnes/Voxpad/commit/023d4036859e1d423db5d4da3d5d3c8321800bbf) | 2026-11-27 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [ci(release): run the rust tests before publishing a release](https://github.com/L-at-nnes/Voxpad/commit/d18320b2ee945fa4d2e214f13c3118aa2f456175) | 2026-11-27 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [ci: run the ci workflow on pushes to main instead of master](https://github.com/L-at-nnes/Voxpad/commit/d14ffceeb576dc56fed24eefcc658b61106fa53c) | 2026-11-27 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [chore(release): bump version to 0.3.4](https://github.com/L-at-nnes/Voxpad/commit/3e44623ca88c26c2973e0b90a6ac1f96f5e71af4) | 2026-11-27 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [docs: describe the play all toggle and refresh screenshots](https://github.com/L-at-nnes/Voxpad/commit/8eb32e360c6ee298786fe1f4306c0caed21842b4) | 2026-11-27 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [feat(inspector): turn the play all button violet and into...](https://github.com/L-at-nnes/Voxpad/commit/4285e55ea42d7a3c0232ea7ec403be5934c8cb3b) | 2026-11-27 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [feat(store): make play all a toggle that cuts playback an...](https://github.com/L-at-nnes/Voxpad/commit/55e6685e6a74458973058509590c53dec6a55acf) | 2026-11-27 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [chore(release): bump version to 0.3.3](https://github.com/L-at-nnes/Voxpad/commit/7254d3dd6739ef29cf46f3400c81b3e24401e102) | 2026-11-27 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [docs: refresh screenshots and add the play all one](https://github.com/L-at-nnes/Voxpad/commit/73080c1c23c2b0052203af074130e602aba9c844) | 2026-11-27 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.1.0](https://github.com/L-at-nnes/qobuzdlx.web/commit/4e937c9fb83e5860d11fa36f8979545e3accbc7d) | 2026-12-03 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): refresh the rate limit screenshots for the ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/6396df65b83fff4e577349fe1ee8432771440eaa) | 2026-12-03 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(settings): limit the download speed to 5 MB/s by def...](https://github.com/L-at-nnes/qobuzdlx.web/commit/e5eb2e7c5e7a418577986a71a8536afab7834969) | 2026-12-03 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(qobuz): send the app and the token in headers only, w...](https://github.com/L-at-nnes/qobuzdlx.web/commit/58558bd5ca0e41d14ebf69e554a81455fe7fc421) | 2026-12-03 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(ci): check advisories and licenses with cargo deny ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/d9988f70caebdd963a6b54945204474196ec0fed) | 2026-12-03 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(deps): update the dependencies that had a known vulne...](https://github.com/L-at-nnes/qobuzdlx.web/commit/0b36499ae9624de180382171f3d694caf38fbf7c) | 2026-12-03 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): explain the automatic search for an address...](https://github.com/L-at-nnes/qobuzdlx.web/commit/786a11c476bb3010b21459ab2567e1cc27d9ff17) | 2026-12-03 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(download): do not ask for each track of an album or ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/42938488758bda63d36869f0bea522e5cc1fb7b5) | 2026-12-03 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(download): a refusal that names a vpn is not a subscr...](https://github.com/L-at-nnes/qobuzdlx.web/commit/b411f5ee9b32e13227342304deee6199a2099a86) | 2026-12-03 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(session): keep the saved session on a 403 and say the...](https://github.com/L-at-nnes/qobuzdlx.web/commit/499c1f84d2d609e05e1a059fe63ce7ffb5b98dd3) | 2026-12-03 |
 
 </div>
 <!-- recent_commits ends -->

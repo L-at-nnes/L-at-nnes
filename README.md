@@ -34,16 +34,16 @@
 
 | Repo | Commit | Date |
 |---|---|---|
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.1.0](https://github.com/L-at-nnes/qobuzdlx.web/commit/4e937c9fb83e5860d11fa36f8979545e3accbc7d) | 2026-12-03 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): refresh the rate limit screenshots for the ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/6396df65b83fff4e577349fe1ee8432771440eaa) | 2026-12-03 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(settings): limit the download speed to 5 MB/s by def...](https://github.com/L-at-nnes/qobuzdlx.web/commit/e5eb2e7c5e7a418577986a71a8536afab7834969) | 2026-12-03 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(qobuz): send the app and the token in headers only, w...](https://github.com/L-at-nnes/qobuzdlx.web/commit/58558bd5ca0e41d14ebf69e554a81455fe7fc421) | 2026-12-03 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(ci): check advisories and licenses with cargo deny ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/d9988f70caebdd963a6b54945204474196ec0fed) | 2026-12-03 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(deps): update the dependencies that had a known vulne...](https://github.com/L-at-nnes/qobuzdlx.web/commit/0b36499ae9624de180382171f3d694caf38fbf7c) | 2026-12-03 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): explain the automatic search for an address...](https://github.com/L-at-nnes/qobuzdlx.web/commit/786a11c476bb3010b21459ab2567e1cc27d9ff17) | 2026-12-03 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(download): do not ask for each track of an album or ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/42938488758bda63d36869f0bea522e5cc1fb7b5) | 2026-12-03 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(download): a refusal that names a vpn is not a subscr...](https://github.com/L-at-nnes/qobuzdlx.web/commit/b411f5ee9b32e13227342304deee6199a2099a86) | 2026-12-03 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(session): keep the saved session on a 403 and say the...](https://github.com/L-at-nnes/qobuzdlx.web/commit/499c1f84d2d609e05e1a059fe63ce7ffb5b98dd3) | 2026-12-03 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [chore(release): bump version to 0.4.1](https://github.com/L-at-nnes/Voxpad/commit/7b227aa37fe9a9d41dd4c54cef32fc444ee2f3bc) | 2026-12-03 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [docs: refresh screenshots](https://github.com/L-at-nnes/Voxpad/commit/a1df29a737b0f03ef5a8a5abaaab05f5f5049932) | 2026-12-03 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [style(ui): restore the 1.45 line height of the old interface](https://github.com/L-at-nnes/Voxpad/commit/6623c4aed19bcd3964d59abce361f98a9e3dbca0) | 2026-12-03 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [style(ui): lighten the field labels in the side panel](https://github.com/L-at-nnes/Voxpad/commit/c06311373b10545b0fdaec55d0d62d12c787ed94) | 2026-12-03 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [style(ui): give the tag rows their old height](https://github.com/L-at-nnes/Voxpad/commit/4d4ea95e0bf4b0b160b8db84cf1fbf5fe3226526) | 2026-12-03 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [fix(settings): default the text size to 100% like the old...](https://github.com/L-at-nnes/Voxpad/commit/89c747f3980912f8490a1d3f1cb252a7efcf51a4) | 2026-12-03 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [ci(docker): bump download-artifact to v7 to match upload-...](https://github.com/L-at-nnes/qobuzdlx.web/commit/98ca67b3f517b4d317b80bc86e611390b1f168d2) | 2026-12-03 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(docker): use node 24 lts for the web stage](https://github.com/L-at-nnes/qobuzdlx.web/commit/e625790bcb137b30ff92775d80d1eb680fffc884) | 2026-12-03 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [fix(audio): adapt sample rate and stream config to the cp...](https://github.com/L-at-nnes/Voxpad/commit/61c02b7eeb8efade054fc20e00b84efd45c0f16c) | 2026-12-03 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [refactor(audio): read device names from the cpal 0.18 des...](https://github.com/L-at-nnes/Voxpad/commit/3c7e1ffba9d687758b29a03bc79a92b4bdc736ec) | 2026-12-03 |
 
 </div>
 <!-- recent_commits ends -->

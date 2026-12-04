@@ -34,16 +34,16 @@
 
 | Repo | Commit | Date |
 |---|---|---|
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [chore(release): bump version to 0.4.1](https://github.com/L-at-nnes/Voxpad/commit/7b227aa37fe9a9d41dd4c54cef32fc444ee2f3bc) | 2026-12-03 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [docs: refresh screenshots](https://github.com/L-at-nnes/Voxpad/commit/a1df29a737b0f03ef5a8a5abaaab05f5f5049932) | 2026-12-03 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [style(ui): restore the 1.45 line height of the old interface](https://github.com/L-at-nnes/Voxpad/commit/6623c4aed19bcd3964d59abce361f98a9e3dbca0) | 2026-12-03 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [style(ui): lighten the field labels in the side panel](https://github.com/L-at-nnes/Voxpad/commit/c06311373b10545b0fdaec55d0d62d12c787ed94) | 2026-12-03 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [style(ui): give the tag rows their old height](https://github.com/L-at-nnes/Voxpad/commit/4d4ea95e0bf4b0b160b8db84cf1fbf5fe3226526) | 2026-12-03 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [fix(settings): default the text size to 100% like the old...](https://github.com/L-at-nnes/Voxpad/commit/89c747f3980912f8490a1d3f1cb252a7efcf51a4) | 2026-12-03 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [ci(docker): bump download-artifact to v7 to match upload-...](https://github.com/L-at-nnes/qobuzdlx.web/commit/98ca67b3f517b4d317b80bc86e611390b1f168d2) | 2026-12-03 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(docker): use node 24 lts for the web stage](https://github.com/L-at-nnes/qobuzdlx.web/commit/e625790bcb137b30ff92775d80d1eb680fffc884) | 2026-12-03 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [fix(audio): adapt sample rate and stream config to the cp...](https://github.com/L-at-nnes/Voxpad/commit/61c02b7eeb8efade054fc20e00b84efd45c0f16c) | 2026-12-03 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [refactor(audio): read device names from the cpal 0.18 des...](https://github.com/L-at-nnes/Voxpad/commit/3c7e1ffba9d687758b29a03bc79a92b4bdc736ec) | 2026-12-03 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(dependabot): switch to monthly grouped updates](https://github.com/L-at-nnes/qobuzdlx.web/commit/f9d5b551b4e8b3603d1dd60b3f39ec7eed72056e) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(deps-dev): bump vitest from 4.1.11 to 5.1.2 in /web...](https://github.com/L-at-nnes/qobuzdlx.web/commit/7bbdb1695f7681504ebcae71414b94a5ee57b535) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(deps-dev): bump vite from 8.3.4 to 8.4.0 in /web (#24)](https://github.com/L-at-nnes/qobuzdlx.web/commit/00066d7353237393c92bda14278f2b3faba33ca1) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(deps-dev): bump svelte-check from 4.7.8 to 4.7.9 in...](https://github.com/L-at-nnes/qobuzdlx.web/commit/58bbf1a9925fe3dc82fb0efda5a0916f1209a4d4) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(deps-dev): bump @sveltejs/adapter-static in /web (#26)](https://github.com/L-at-nnes/qobuzdlx.web/commit/0317b3271d96a73e91835c588d9b4cf475eaaf8b) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(deps): bump sha2 from 0.11.0 to 0.11.3 (#20)](https://github.com/L-at-nnes/qobuzdlx.web/commit/a73d856ea0bbefc8008c92e058da3ba9d4939e6f) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(deps): bump regex from 1.13.1 to 1.13.2 (#22)](https://github.com/L-at-nnes/qobuzdlx.web/commit/5f11d064921775cb31a599040261257f924e60cf) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(deps): bump anyhow from 1.0.104 to 1.0.105 (#17)](https://github.com/L-at-nnes/qobuzdlx.web/commit/7dfa5140643713d5bc78679c393bbc9fc216621a) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(deps): bump docker/setup-buildx-action from 3 to 4 ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/19459213a4f5441a7cc509b3d17c00d079647302) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(deps): bump actions/download-artifact from 7 to 8 (...](https://github.com/L-at-nnes/qobuzdlx.web/commit/f013f980b9d23f8ca78f2669867ef79597191701) | 2026-12-04 |
 
 </div>
 <!-- recent_commits ends -->

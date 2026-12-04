@@ -34,16 +34,16 @@
 
 | Repo | Commit | Date |
 |---|---|---|
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(dependabot): switch to monthly grouped updates](https://github.com/L-at-nnes/qobuzdlx.web/commit/f9d5b551b4e8b3603d1dd60b3f39ec7eed72056e) | 2026-12-04 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(deps-dev): bump vitest from 4.1.11 to 5.1.2 in /web...](https://github.com/L-at-nnes/qobuzdlx.web/commit/7bbdb1695f7681504ebcae71414b94a5ee57b535) | 2026-12-04 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(deps-dev): bump vite from 8.3.4 to 8.4.0 in /web (#24)](https://github.com/L-at-nnes/qobuzdlx.web/commit/00066d7353237393c92bda14278f2b3faba33ca1) | 2026-12-04 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(deps-dev): bump svelte-check from 4.7.8 to 4.7.9 in...](https://github.com/L-at-nnes/qobuzdlx.web/commit/58bbf1a9925fe3dc82fb0efda5a0916f1209a4d4) | 2026-12-04 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(deps-dev): bump @sveltejs/adapter-static in /web (#26)](https://github.com/L-at-nnes/qobuzdlx.web/commit/0317b3271d96a73e91835c588d9b4cf475eaaf8b) | 2026-12-04 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(deps): bump sha2 from 0.11.0 to 0.11.3 (#20)](https://github.com/L-at-nnes/qobuzdlx.web/commit/a73d856ea0bbefc8008c92e058da3ba9d4939e6f) | 2026-12-04 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(deps): bump regex from 1.13.1 to 1.13.2 (#22)](https://github.com/L-at-nnes/qobuzdlx.web/commit/5f11d064921775cb31a599040261257f924e60cf) | 2026-12-04 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(deps): bump anyhow from 1.0.104 to 1.0.105 (#17)](https://github.com/L-at-nnes/qobuzdlx.web/commit/7dfa5140643713d5bc78679c393bbc9fc216621a) | 2026-12-04 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(deps): bump docker/setup-buildx-action from 3 to 4 ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/19459213a4f5441a7cc509b3d17c00d079647302) | 2026-12-04 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [build(deps): bump actions/download-artifact from 7 to 8 (...](https://github.com/L-at-nnes/qobuzdlx.web/commit/f013f980b9d23f8ca78f2669867ef79597191701) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): describe the open button on the album in pr...](https://github.com/L-at-nnes/qobuzdlx.web/commit/33fae91cb4c9463338edaf7e345e2621fa494f0f) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(demo): show the limit that started the break and ref...](https://github.com/L-at-nnes/qobuzdlx.web/commit/e2141e734ea30774e09248c17eb10ad0b5912b70) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(queue): name the limit that started a long break in ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/91a18e7bb08347899295360d875264f1d596b6c5) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(downloads): add open-on-qobuz button to the album in...](https://github.com/L-at-nnes/qobuzdlx.web/commit/5386e3c81f34539e0f785005bb8ae267e24d9da9) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [ci(docker): create the github release after the image is ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/db4cf413203aebb6b1528058e12d3db7098b778c) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs: Update video](https://github.com/L-at-nnes/qobuzdlx.web/commit/0785e31373243248a2ee6b8f3741a7f9d072c149) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.2.0](https://github.com/L-at-nnes/qobuzdlx.web/commit/f5df603f05cdb9b0d1e3c98c73d2a5e38dd624e1) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): refresh the screenshots and describe the ne...](https://github.com/L-at-nnes/qobuzdlx.web/commit/43a5c3201debc5e4a04f6047bc9cbbf608a28a7a) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(settings): show one category per page](https://github.com/L-at-nnes/qobuzdlx.web/commit/c33ebd8e1d036df892f5d21e1a062296faf72967) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [refactor(settings): move diagnostics out of the account s...](https://github.com/L-at-nnes/qobuzdlx.web/commit/24fe7b3ed6155e772628904f40f758f87efaf45c) | 2026-12-04 |
 
 </div>
 <!-- recent_commits ends -->

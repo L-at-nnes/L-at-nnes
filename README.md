@@ -34,16 +34,16 @@
 
 | Repo | Commit | Date |
 |---|---|---|
-| [L-at-nnes/amule](https://github.com/L-at-nnes/amule) | [fix(natt): try the IPv4 a requester names in its rendezvo...](https://github.com/L-at-nnes/amule/commit/b2cb64f4d86c6388ad30d1429e240cfe7aa1aaaa) | 2026-12-05 |
-| [L-at-nnes/amule](https://github.com/L-at-nnes/amule) | [fix(test): match backtrace frames that LTO marks as clone...](https://github.com/L-at-nnes/amule/commit/506fc448240db25b2be9cc55c243d0788b624a36) | 2026-12-05 |
-| [L-at-nnes/amule](https://github.com/L-at-nnes/amule) | [test(search): retry the global search until eD2k is conne...](https://github.com/L-at-nnes/amule/commit/447e502c589c28795dfdbf5a4ea62ac881a1516c) | 2026-12-05 |
-| [L-at-nnes/amule](https://github.com/L-at-nnes/amule) | [fix(kad): keep our outside UDP port fresh behind a NAT (#...](https://github.com/L-at-nnes/amule/commit/b7ee6bb700a38870553ece26b0611e934af9e4a0) | 2026-12-05 |
-| [L-at-nnes/amule](https://github.com/L-at-nnes/amule) | [Merge pull request #2748 from weblate/weblate-amule-amule...](https://github.com/L-at-nnes/amule/commit/3590eb2dcb7d1d6a80f0ac8f1a92b1a21d3d21bf) | 2026-12-05 |
-| [L-at-nnes/amule](https://github.com/L-at-nnes/amule) | [Translated using Weblate](https://github.com/L-at-nnes/amule/commit/83a63b7dc4fc9f6bcc60fcc2f4f1471ea184d6e8) | 2026-12-05 |
-| [L-at-nnes/amule](https://github.com/L-at-nnes/amule) | [fix(build): list libngtcp2-dev with the QUIC build packag...](https://github.com/L-at-nnes/amule/commit/5c5ca6ecd4dfe1034f1374c4019ba054659d57e9) | 2026-12-05 |
-| [L-at-nnes/amule](https://github.com/L-at-nnes/amule) | [docs(install): add the APT setup script and a Linux packa...](https://github.com/L-at-nnes/amule/commit/62ea5546ce86cb3f0644e21c0fb6d30ac6bf7ade) | 2026-12-05 |
-| [L-at-nnes/amule](https://github.com/L-at-nnes/amule) | [fix(natt): name our outside UDP port in a Kad rendezvous ...](https://github.com/L-at-nnes/amule/commit/62425dd4467461a8122425be70d1834e1720d418) | 2026-12-05 |
-| [L-at-nnes/amule](https://github.com/L-at-nnes/amule) | [fix(prefs): show the obfuscation flags in effect, so thei...](https://github.com/L-at-nnes/amule/commit/41e9ed1b6a20f7b534892aa9ce316c06fdded7e5) | 2026-12-05 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): describe the open button on the album in pr...](https://github.com/L-at-nnes/qobuzdlx.web/commit/33fae91cb4c9463338edaf7e345e2621fa494f0f) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(demo): show the limit that started the break and ref...](https://github.com/L-at-nnes/qobuzdlx.web/commit/e2141e734ea30774e09248c17eb10ad0b5912b70) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(queue): name the limit that started a long break in ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/91a18e7bb08347899295360d875264f1d596b6c5) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(downloads): add open-on-qobuz button to the album in...](https://github.com/L-at-nnes/qobuzdlx.web/commit/5386e3c81f34539e0f785005bb8ae267e24d9da9) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [ci(docker): create the github release after the image is ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/db4cf413203aebb6b1528058e12d3db7098b778c) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs: Update video](https://github.com/L-at-nnes/qobuzdlx.web/commit/0785e31373243248a2ee6b8f3741a7f9d072c149) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.2.0](https://github.com/L-at-nnes/qobuzdlx.web/commit/f5df603f05cdb9b0d1e3c98c73d2a5e38dd624e1) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): refresh the screenshots and describe the ne...](https://github.com/L-at-nnes/qobuzdlx.web/commit/43a5c3201debc5e4a04f6047bc9cbbf608a28a7a) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(settings): show one category per page](https://github.com/L-at-nnes/qobuzdlx.web/commit/c33ebd8e1d036df892f5d21e1a062296faf72967) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [refactor(settings): move diagnostics out of the account s...](https://github.com/L-at-nnes/qobuzdlx.web/commit/24fe7b3ed6155e772628904f40f758f87efaf45c) | 2026-12-04 |
 
 </div>
 <!-- recent_commits ends -->

@@ -2,7 +2,6 @@ import { readFile, writeFile } from "node:fs/promises";
 
 const USERNAME = "L-at-nnes";
 const MAX_COMMITS = 10;
-const BOT_NAME = "github-actions[bot]";
 const START = "<!-- recent_commits starts -->";
 const END = "<!-- recent_commits ends -->";
 
@@ -29,16 +28,16 @@ async function fetchJson(url) {
 
 async function fetchRecentCommits() {
   const repos = await fetchJson(
-    `https://api.github.com/users/${USERNAME}/repos?sort=pushed&per_page=${MAX_COMMITS}`
+    `https://api.github.com/users/${USERNAME}/repos?sort=pushed&per_page=30`
   );
 
   const perRepo = await Promise.all(
     repos.map(async (repo) => {
       const list = await fetchJson(
-        `https://api.github.com/repos/${repo.full_name}/commits?per_page=${MAX_COMMITS * 2}`
+        `https://api.github.com/repos/${repo.full_name}/commits?per_page=100`
       );
       return list
-        .filter((commit) => commit.commit.author.name !== BOT_NAME)
+        .filter((commit) => commit.author?.login === USERNAME)
         .slice(0, MAX_COMMITS)
         .map((commit) => ({
           repo: repo.full_name,

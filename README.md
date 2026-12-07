@@ -34,16 +34,16 @@
 
 | Repo | Commit | Date |
 |---|---|---|
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): describe the open button on the album in pr...](https://github.com/L-at-nnes/qobuzdlx.web/commit/33fae91cb4c9463338edaf7e345e2621fa494f0f) | 2026-12-04 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(demo): show the limit that started the break and ref...](https://github.com/L-at-nnes/qobuzdlx.web/commit/e2141e734ea30774e09248c17eb10ad0b5912b70) | 2026-12-04 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(queue): name the limit that started a long break in ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/91a18e7bb08347899295360d875264f1d596b6c5) | 2026-12-04 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(downloads): add open-on-qobuz button to the album in...](https://github.com/L-at-nnes/qobuzdlx.web/commit/5386e3c81f34539e0f785005bb8ae267e24d9da9) | 2026-12-04 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [ci(docker): create the github release after the image is ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/db4cf413203aebb6b1528058e12d3db7098b778c) | 2026-12-04 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs: Update video](https://github.com/L-at-nnes/qobuzdlx.web/commit/0785e31373243248a2ee6b8f3741a7f9d072c149) | 2026-12-04 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.2.0](https://github.com/L-at-nnes/qobuzdlx.web/commit/f5df603f05cdb9b0d1e3c98c73d2a5e38dd624e1) | 2026-12-04 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): refresh the screenshots and describe the ne...](https://github.com/L-at-nnes/qobuzdlx.web/commit/43a5c3201debc5e4a04f6047bc9cbbf608a28a7a) | 2026-12-04 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(settings): show one category per page](https://github.com/L-at-nnes/qobuzdlx.web/commit/c33ebd8e1d036df892f5d21e1a062296faf72967) | 2026-12-04 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [refactor(settings): move diagnostics out of the account s...](https://github.com/L-at-nnes/qobuzdlx.web/commit/24fe7b3ed6155e772628904f40f758f87efaf45c) | 2026-12-04 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.3.0](https://github.com/L-at-nnes/qobuzdlx.web/commit/5053a7b4cd0dc2ac6091f3d1997328009fe77abf) | 2026-12-06 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [Refresh the screenshots (#33)](https://github.com/L-at-nnes/qobuzdlx.web/commit/1e4136635eaff15c1b7c288182d29609409bda72) | 2026-12-06 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [Add a folder for unfinished downloads (#32)](https://github.com/L-at-nnes/qobuzdlx.web/commit/02f0056a50574343d43a920059a62d4c4ba8ab32) | 2026-12-06 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(docker): let the container user be set with PUID and...](https://github.com/L-at-nnes/qobuzdlx.web/commit/d653465c5c550136448a4c4e52e4959c6a7c7da8) | 2026-12-06 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): describe the session renewal, SECRET_KEY an...](https://github.com/L-at-nnes/qobuzdlx.web/commit/f4a7aa51fd0e1aead4240abb7d830a1aab2e60ae) | 2026-12-06 |
+| [L-at-nnes/L-at-nnes](https://github.com/L-at-nnes/L-at-nnes) | [fix(readme): show only own commits in recent commits](https://github.com/L-at-nnes/L-at-nnes/commit/cbd2ac59d8e4490e8382ebecb99bb127247be94b) | 2026-12-06 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(docker): pass SECRET_KEY through the compose files ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/2453100260082506a71443663e5eb11f3b20edc9) | 2026-12-06 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(demo): add the statistics scene and refresh the scre...](https://github.com/L-at-nnes/qobuzdlx.web/commit/192961595ab9ba95e086c14231beccd013f656a9) | 2026-12-06 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(web): add a statistics tab with the limits, the volu...](https://github.com/L-at-nnes/qobuzdlx.web/commit/bc9be7bce27395b5b8c71cdac387929683791e15) | 2026-12-06 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(stats): keep an hourly history of the downloads and ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/1c4f4159bcf3cb7d7025a6ace3bc396dbab2f0a3) | 2026-12-05 |
 
 </div>
 <!-- recent_commits ends -->

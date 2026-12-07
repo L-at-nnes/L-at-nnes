@@ -34,16 +34,16 @@
 
 | Repo | Commit | Date |
 |---|---|---|
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(plugins): stop tracking compiled python files](https://github.com/L-at-nnes/qobuzdlx.web/commit/ca38241404c1865c9f2846996a39b7fef33a08da) | 2026-12-07 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): describe the droppedneedle plugin](https://github.com/L-at-nnes/qobuzdlx.web/commit/b6860e6622ef6af07810e95ef027299d694e4427) | 2026-12-07 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(droppedneedle): say the importer may move the files](https://github.com/L-at-nnes/qobuzdlx.web/commit/af77f9764a7bb6e07e16652e548974ce10df1b22) | 2026-12-07 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs: add the droppedneedle guide](https://github.com/L-at-nnes/qobuzdlx.web/commit/be39275353773468b7036ab1164c867639eb6529) | 2026-12-07 |
+| [L-at-nnes/tweet2screenshoot](https://github.com/L-at-nnes/tweet2screenshoot) | [first commit](https://github.com/L-at-nnes/tweet2screenshoot/commit/5998c210548eb797cc282695d99fad8e18772103) | 2026-12-07 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(plugins): add a compose example and a readme for the...](https://github.com/L-at-nnes/qobuzdlx.web/commit/ac63b5ef1b6460b56170d570c7a402a45896c9b5) | 2026-12-07 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [test(plugins): cover the droppedneedle plugin against a f...](https://github.com/L-at-nnes/qobuzdlx.web/commit/f0ebb7afedba1dc839014fc7c9f5a100016c6966) | 2026-12-07 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [add(plugins): droppedneedle plugin that downloads albums ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/d5fd971524f42ecf222fb12140a46731c6d4beaf) | 2026-12-07 |
 | [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.3.0](https://github.com/L-at-nnes/qobuzdlx.web/commit/5053a7b4cd0dc2ac6091f3d1997328009fe77abf) | 2026-12-06 |
 | [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [Refresh the screenshots (#33)](https://github.com/L-at-nnes/qobuzdlx.web/commit/1e4136635eaff15c1b7c288182d29609409bda72) | 2026-12-06 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [Add a folder for unfinished downloads (#32)](https://github.com/L-at-nnes/qobuzdlx.web/commit/02f0056a50574343d43a920059a62d4c4ba8ab32) | 2026-12-06 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(docker): let the container user be set with PUID and...](https://github.com/L-at-nnes/qobuzdlx.web/commit/d653465c5c550136448a4c4e52e4959c6a7c7da8) | 2026-12-06 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): describe the session renewal, SECRET_KEY an...](https://github.com/L-at-nnes/qobuzdlx.web/commit/f4a7aa51fd0e1aead4240abb7d830a1aab2e60ae) | 2026-12-06 |
-| [L-at-nnes/L-at-nnes](https://github.com/L-at-nnes/L-at-nnes) | [fix(readme): show only own commits in recent commits](https://github.com/L-at-nnes/L-at-nnes/commit/cbd2ac59d8e4490e8382ebecb99bb127247be94b) | 2026-12-06 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(docker): pass SECRET_KEY through the compose files ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/2453100260082506a71443663e5eb11f3b20edc9) | 2026-12-06 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(demo): add the statistics scene and refresh the scre...](https://github.com/L-at-nnes/qobuzdlx.web/commit/192961595ab9ba95e086c14231beccd013f656a9) | 2026-12-06 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(web): add a statistics tab with the limits, the volu...](https://github.com/L-at-nnes/qobuzdlx.web/commit/bc9be7bce27395b5b8c71cdac387929683791e15) | 2026-12-06 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(stats): keep an hourly history of the downloads and ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/1c4f4159bcf3cb7d7025a6ace3bc396dbab2f0a3) | 2026-12-05 |
 
 </div>
 <!-- recent_commits ends -->

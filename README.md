@@ -34,16 +34,16 @@
 
 | Repo | Commit | Date |
 |---|---|---|
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(plugins): stop tracking compiled python files](https://github.com/L-at-nnes/qobuzdlx.web/commit/ca38241404c1865c9f2846996a39b7fef33a08da) | 2026-12-07 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): describe the droppedneedle plugin](https://github.com/L-at-nnes/qobuzdlx.web/commit/b6860e6622ef6af07810e95ef027299d694e4427) | 2026-12-07 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(droppedneedle): say the importer may move the files](https://github.com/L-at-nnes/qobuzdlx.web/commit/af77f9764a7bb6e07e16652e548974ce10df1b22) | 2026-12-07 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs: add the droppedneedle guide](https://github.com/L-at-nnes/qobuzdlx.web/commit/be39275353773468b7036ab1164c867639eb6529) | 2026-12-07 |
-| [L-at-nnes/tweet2screenshoot](https://github.com/L-at-nnes/tweet2screenshoot) | [first commit](https://github.com/L-at-nnes/tweet2screenshoot/commit/5998c210548eb797cc282695d99fad8e18772103) | 2026-12-07 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(plugins): add a compose example and a readme for the...](https://github.com/L-at-nnes/qobuzdlx.web/commit/ac63b5ef1b6460b56170d570c7a402a45896c9b5) | 2026-12-07 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [test(plugins): cover the droppedneedle plugin against a f...](https://github.com/L-at-nnes/qobuzdlx.web/commit/f0ebb7afedba1dc839014fc7c9f5a100016c6966) | 2026-12-07 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [add(plugins): droppedneedle plugin that downloads albums ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/d5fd971524f42ecf222fb12140a46731c6d4beaf) | 2026-12-07 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.3.0](https://github.com/L-at-nnes/qobuzdlx.web/commit/5053a7b4cd0dc2ac6091f3d1997328009fe77abf) | 2026-12-06 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [Refresh the screenshots (#33)](https://github.com/L-at-nnes/qobuzdlx.web/commit/1e4136635eaff15c1b7c288182d29609409bda72) | 2026-12-06 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [chore(release): bump version to 0.5.0](https://github.com/L-at-nnes/Voxpad/commit/e2c005f8dc9f67f5ebc8fd8cb086588ec0f9352c) | 2026-12-08 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [docs(images): regenerate screenshots with the live progra...](https://github.com/L-at-nnes/Voxpad/commit/1c6d1eaa1f1912e759877c733ba44452825d09e7) | 2026-12-08 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [docs: document leaving programs out of live mode](https://github.com/L-at-nnes/Voxpad/commit/0592ae8771e26c0e8f538e8b5ec0d4dc626b99fc) | 2026-12-08 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [chore(screenshots): add the live programs shot](https://github.com/L-at-nnes/Voxpad/commit/95e1023db4cecca45a74512590b922df96a8a05f) | 2026-12-08 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [feat(ui): add the dialog to choose the programs left out ...](https://github.com/L-at-nnes/Voxpad/commit/a07b14dff269853e409945e3e95632329c3a76f3) | 2026-12-08 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [chore(clippy): silence lints in the program capture code](https://github.com/L-at-nnes/Voxpad/commit/0e52fb5e1c50aa98ad1a7fbad3cb1dacc5423a78) | 2026-12-08 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [feat(audio): leave excluded programs out of the live relay](https://github.com/L-at-nnes/Voxpad/commit/8c9a1abaf7ad0a686c1234c7f0a69705f35b115a) | 2026-12-08 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [feat(audio): record a single program with windows process...](https://github.com/L-at-nnes/Voxpad/commit/8b10a2faa02ea0a0d4a55aed44dfee193b7f4e82) | 2026-12-08 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [feat(audio): list running programs and the ones making sound](https://github.com/L-at-nnes/Voxpad/commit/dbd4817ce3cebfce0e4ba8ca88ccc62c77509eeb) | 2026-12-08 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [feat(settings): add the list of programs excluded from li...](https://github.com/L-at-nnes/Voxpad/commit/39b807d41d7633e88354aeed41fe972d0d8d888d) | 2026-12-08 |
 
 </div>
 <!-- recent_commits ends -->

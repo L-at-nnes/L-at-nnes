@@ -34,16 +34,16 @@
 
 | Repo | Commit | Date |
 |---|---|---|
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [chore(release): bump version to 0.5.1](https://github.com/L-at-nnes/Voxpad/commit/85efe33d7f0d8d8ee7cfe472069fcc4d9dfa4227) | 2026-12-09 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [docs: explain how voxpad and the programs above it stay o...](https://github.com/L-at-nnes/Voxpad/commit/2ddf6356b13f1cb6ec3a8140feab7220f162cbb8) | 2026-12-09 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [fix(audio): never record a program whose process tree hol...](https://github.com/L-at-nnes/Voxpad/commit/5d2fcacda0d281ab5a7e68b7e37fecfe5c062c28) | 2026-12-09 |
+| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [fix(audio): stop live mode from recording voxpad itself, ...](https://github.com/L-at-nnes/Voxpad/commit/26a643b73226ba8738c13189c09918191f2cf005) | 2026-12-09 |
 | [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.3.2](https://github.com/L-at-nnes/qobuzdlx.web/commit/564b35ae54e8d822088f9d07b019f61a446952d4) | 2026-12-09 |
 | [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(deps): bump serde to 1.0.230 and serde_json to 1.0.15...](https://github.com/L-at-nnes/qobuzdlx.web/commit/316e5a1e9a2c0bddbc53479892471c7dad67550b) | 2026-12-09 |
 | [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(deps): bump serde to 1.0.230 and serde_json to 1.0.15...](https://github.com/L-at-nnes/qobuzdlx.web/commit/10c67a572d80b6b2b084f7de9721786cb03c6c70) | 2026-12-09 |
 | [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.3.1](https://github.com/L-at-nnes/qobuzdlx.web/commit/12e06c7ded5760d77a33aea809d6d1d6dccc8d59) | 2026-12-09 |
 | [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(qobuz): drop the useless buffer size limit, the cdn r...](https://github.com/L-at-nnes/qobuzdlx.web/commit/d9e502850278d998d11ce58b7f219599b0670f0b) | 2026-12-09 |
 | [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(qobuz): raise the http1 response head limits so large...](https://github.com/L-at-nnes/qobuzdlx.web/commit/11016b1be4d5c9e938b8a305ee17476b69300056) | 2026-12-08 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [chore(release): bump version to 0.5.0](https://github.com/L-at-nnes/Voxpad/commit/e2c005f8dc9f67f5ebc8fd8cb086588ec0f9352c) | 2026-12-08 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [docs(images): regenerate screenshots with the live progra...](https://github.com/L-at-nnes/Voxpad/commit/1c6d1eaa1f1912e759877c733ba44452825d09e7) | 2026-12-08 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [docs: document leaving programs out of live mode](https://github.com/L-at-nnes/Voxpad/commit/0592ae8771e26c0e8f538e8b5ec0d4dc626b99fc) | 2026-12-08 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [chore(screenshots): add the live programs shot](https://github.com/L-at-nnes/Voxpad/commit/95e1023db4cecca45a74512590b922df96a8a05f) | 2026-12-08 |
 
 </div>
 <!-- recent_commits ends -->

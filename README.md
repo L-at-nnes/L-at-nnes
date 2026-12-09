@@ -34,6 +34,7 @@
 
 | Repo | Commit | Date |
 |---|---|---|
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(qobuz): raise the http1 response head limits so large...](https://github.com/L-at-nnes/qobuzdlx.web/commit/11016b1be4d5c9e938b8a305ee17476b69300056) | 2026-12-08 |
 | [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [chore(release): bump version to 0.5.0](https://github.com/L-at-nnes/Voxpad/commit/e2c005f8dc9f67f5ebc8fd8cb086588ec0f9352c) | 2026-12-08 |
 | [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [docs(images): regenerate screenshots with the live progra...](https://github.com/L-at-nnes/Voxpad/commit/1c6d1eaa1f1912e759877c733ba44452825d09e7) | 2026-12-08 |
 | [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [docs: document leaving programs out of live mode](https://github.com/L-at-nnes/Voxpad/commit/0592ae8771e26c0e8f538e8b5ec0d4dc626b99fc) | 2026-12-08 |
@@ -43,7 +44,6 @@
 | [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [feat(audio): leave excluded programs out of the live relay](https://github.com/L-at-nnes/Voxpad/commit/8c9a1abaf7ad0a686c1234c7f0a69705f35b115a) | 2026-12-08 |
 | [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [feat(audio): record a single program with windows process...](https://github.com/L-at-nnes/Voxpad/commit/8b10a2faa02ea0a0d4a55aed44dfee193b7f4e82) | 2026-12-08 |
 | [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [feat(audio): list running programs and the ones making sound](https://github.com/L-at-nnes/Voxpad/commit/dbd4817ce3cebfce0e4ba8ca88ccc62c77509eeb) | 2026-12-08 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [feat(settings): add the list of programs excluded from li...](https://github.com/L-at-nnes/Voxpad/commit/39b807d41d7633e88354aeed41fe972d0d8d888d) | 2026-12-08 |
 
 </div>
 <!-- recent_commits ends -->

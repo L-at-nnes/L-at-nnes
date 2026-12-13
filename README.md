@@ -34,16 +34,16 @@
 
 | Repo | Commit | Date |
 |---|---|---|
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.4.0](https://github.com/L-at-nnes/qobuzdlx.web/commit/2dd787f67c04ab151a46a2a96ac44d5e22cf3765) | 2026-12-12 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(stats): describe the calendar-day periods, update th...](https://github.com/L-at-nnes/qobuzdlx.web/commit/848a3df7e094208d1455a4f8e0077b980cf0cd79) | 2026-12-12 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(eta): describe the kept history and the date shown b...](https://github.com/L-at-nnes/qobuzdlx.web/commit/d4536c5a0629bb144766ca7c4e3d2f4da6a1347b) | 2026-12-12 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(stats): keep the period selector from widening the pa...](https://github.com/L-at-nnes/qobuzdlx.web/commit/03ada43bb95385fa8d3aa9af77d6efba2938ffa6) | 2026-12-12 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(stats): count today, yesterday, 2 and 3 days ago and...](https://github.com/L-at-nnes/qobuzdlx.web/commit/7330c1827f8a93eee443a914ac100a80f0c1532a) | 2026-12-12 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(eta): give the date instead of the time when the end ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/0a8b1078fd92e39272ab326b039ae0dd069872ab) | 2026-12-11 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(queue): keep the cost of finished albums apart so cle...](https://github.com/L-at-nnes/qobuzdlx.web/commit/006e66cc2ce2a0e51a9b31d593a3b90bf3ab6b62) | 2026-12-10 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [chore(release): bump version to 0.5.1](https://github.com/L-at-nnes/Voxpad/commit/85efe33d7f0d8d8ee7cfe472069fcc4d9dfa4227) | 2026-12-09 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [docs: explain how voxpad and the programs above it stay o...](https://github.com/L-at-nnes/Voxpad/commit/2ddf6356b13f1cb6ec3a8140feab7220f162cbb8) | 2026-12-09 |
-| [L-at-nnes/Voxpad](https://github.com/L-at-nnes/Voxpad) | [fix(audio): never record a program whose process tree hol...](https://github.com/L-at-nnes/Voxpad/commit/5d2fcacda0d281ab5a7e68b7e37fecfe5c062c28) | 2026-12-09 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(droppedneedle): name the check of DroppedNeedle 3.4....](https://github.com/L-at-nnes/qobuzdlx.web/commit/3fde32c82c3470056b126c68b4383b3f6d860af8) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(plugins): log which folder and how many files are ha...](https://github.com/L-at-nnes/qobuzdlx.web/commit/c2e2119415c6cf804118b913af8050ab44ccee74) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(stats): retake the statistics screenshots with the n...](https://github.com/L-at-nnes/qobuzdlx.web/commit/c0dd31f343a65fb24b99a7527febbdd9d6e13b4e) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs: describe the volume, albums and tracks charts](https://github.com/L-at-nnes/qobuzdlx.web/commit/569357ffa92b9feb0aa003337f8f690f8774b434) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.4.1](https://github.com/L-at-nnes/qobuzdlx.web/commit/585ad29b57777dec108c77d2dbc1f1c752cd11d5) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(stats): choose volume, albums or tracks for the chart](https://github.com/L-at-nnes/qobuzdlx.web/commit/b0c598e79e346ea8a6e809b3a3bebfc74bc0bd56) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(droppedneedle): describe how files already in the fo...](https://github.com/L-at-nnes/qobuzdlx.web/commit/4de5a9fec535a77c180c7e3fcf2d905b52cc08ec) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [test(plugins): cover albums already in the folder and par...](https://github.com/L-at-nnes/qobuzdlx.web/commit/6426be03e60d9af41bebbc2a2a82c03a7a783419) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(plugins): find an album's files by its track titles w...](https://github.com/L-at-nnes/qobuzdlx.web/commit/117c002cf33298190a054da93f2cda3a9d8d0b71) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(droppedneedle): explain the original mix option](https://github.com/L-at-nnes/qobuzdlx.web/commit/e25be691cb0c1e0eb383b70bb7124402fb78397e) | 2026-12-13 |
 
 </div>
 <!-- recent_commits ends -->

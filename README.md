@@ -34,16 +34,16 @@
 
 | Repo | Commit | Date |
 |---|---|---|
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(droppedneedle): name the check of DroppedNeedle 3.4....](https://github.com/L-at-nnes/qobuzdlx.web/commit/3fde32c82c3470056b126c68b4383b3f6d860af8) | 2026-12-13 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(plugins): log which folder and how many files are ha...](https://github.com/L-at-nnes/qobuzdlx.web/commit/c2e2119415c6cf804118b913af8050ab44ccee74) | 2026-12-13 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(stats): retake the statistics screenshots with the n...](https://github.com/L-at-nnes/qobuzdlx.web/commit/c0dd31f343a65fb24b99a7527febbdd9d6e13b4e) | 2026-12-13 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs: describe the volume, albums and tracks charts](https://github.com/L-at-nnes/qobuzdlx.web/commit/569357ffa92b9feb0aa003337f8f690f8774b434) | 2026-12-13 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.4.1](https://github.com/L-at-nnes/qobuzdlx.web/commit/585ad29b57777dec108c77d2dbc1f1c752cd11d5) | 2026-12-13 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(stats): choose volume, albums or tracks for the chart](https://github.com/L-at-nnes/qobuzdlx.web/commit/b0c598e79e346ea8a6e809b3a3bebfc74bc0bd56) | 2026-12-13 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(droppedneedle): describe how files already in the fo...](https://github.com/L-at-nnes/qobuzdlx.web/commit/4de5a9fec535a77c180c7e3fcf2d905b52cc08ec) | 2026-12-13 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [test(plugins): cover albums already in the folder and par...](https://github.com/L-at-nnes/qobuzdlx.web/commit/6426be03e60d9af41bebbc2a2a82c03a7a783419) | 2026-12-13 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(plugins): find an album's files by its track titles w...](https://github.com/L-at-nnes/qobuzdlx.web/commit/117c002cf33298190a054da93f2cda3a9d8d0b71) | 2026-12-13 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(droppedneedle): explain the original mix option](https://github.com/L-at-nnes/qobuzdlx.web/commit/e25be691cb0c1e0eb383b70bb7124402fb78397e) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.4.3](https://github.com/L-at-nnes/qobuzdlx.web/commit/a7b7ef1f0d4cedc6683fb8b8b7e0268e16ff6288) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): say a playlist counts as one album for the ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/fe4369e0b1d8ee01764730949e46331c3cecc00d) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [test(naming): state the playlist position option the test...](https://github.com/L-at-nnes/qobuzdlx.web/commit/6983df12108d9dce02dd2b34984a095f05641943) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(download): count a playlist as one album for the long...](https://github.com/L-at-nnes/qobuzdlx.web/commit/64a77362934c9049a76179991051155d495f5ff4) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.4.2](https://github.com/L-at-nnes/qobuzdlx.web/commit/cf7f92c92c637567d7d98d139719bd033664e3e0) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): say playlist tracks are numbered by positio...](https://github.com/L-at-nnes/qobuzdlx.web/commit/13df971cdec0877b8040d1a559219f397e4e67d2) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): explain the pasted links in the import sect...](https://github.com/L-at-nnes/qobuzdlx.web/commit/0409f3a07287341f52ec06325468e3a74da8b765) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): list the pasted links among the features](https://github.com/L-at-nnes/qobuzdlx.web/commit/2888a33f61c1efd8619fae48b10264ee336776f2) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(screenshots): add the downloads page with the pasted...](https://github.com/L-at-nnes/qobuzdlx.web/commit/aa3cd9369513b06c2d682042c6e5e28daa2c7e6d) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(web): paste one or several links on the downloads page](https://github.com/L-at-nnes/qobuzdlx.web/commit/a3c8e0a39350702b758e9760c019ddd362c027b1) | 2026-12-13 |
 
 </div>
 <!-- recent_commits ends -->

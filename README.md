@@ -34,16 +34,16 @@
 
 | Repo | Commit | Date |
 |---|---|---|
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.4.4](https://github.com/L-at-nnes/qobuzdlx.web/commit/51004ba2f0987dbb0c14687c882a39da238e66c6) | 2026-12-14 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [test(download): cover a playlist with an album that no lo...](https://github.com/L-at-nnes/qobuzdlx.web/commit/19d6472a3743be824a3f9eefe3685bb21c44af7a) | 2026-12-14 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(download): leave out a playlist track whose album no ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/35dcd6f02310b8e0d5f769d7beb42e528af49a81) | 2026-12-14 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.4.3](https://github.com/L-at-nnes/qobuzdlx.web/commit/a7b7ef1f0d4cedc6683fb8b8b7e0268e16ff6288) | 2026-12-13 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): say a playlist counts as one album for the ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/fe4369e0b1d8ee01764730949e46331c3cecc00d) | 2026-12-13 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [test(naming): state the playlist position option the test...](https://github.com/L-at-nnes/qobuzdlx.web/commit/6983df12108d9dce02dd2b34984a095f05641943) | 2026-12-13 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(download): count a playlist as one album for the long...](https://github.com/L-at-nnes/qobuzdlx.web/commit/64a77362934c9049a76179991051155d495f5ff4) | 2026-12-13 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.4.2](https://github.com/L-at-nnes/qobuzdlx.web/commit/cf7f92c92c637567d7d98d139719bd033664e3e0) | 2026-12-13 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): say playlist tracks are numbered by positio...](https://github.com/L-at-nnes/qobuzdlx.web/commit/13df971cdec0877b8040d1a559219f397e4e67d2) | 2026-12-13 |
-| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): explain the pasted links in the import sect...](https://github.com/L-at-nnes/qobuzdlx.web/commit/0409f3a07287341f52ec06325468e3a74da8b765) | 2026-12-13 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [Merge pull request #39 from L-at-nnes/feat/sample-tracks](https://github.com/L-at-nnes/qobuzdlx.web/commit/ae4554d646188e9eb9d8783880009fe1ae913a1f) | 2026-12-22 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(download): recover albums Qobuz lists no track for, r...](https://github.com/L-at-nnes/qobuzdlx.web/commit/a91c9aabd1ef44f541de2fa22f862661904d03c7) | 2026-12-22 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [Merge pull request #38 from L-at-nnes/feat/version-and-up...](https://github.com/L-at-nnes/qobuzdlx.web/commit/eb8eb3b994d22c28fff6def495cd5292464e1e91) | 2026-12-22 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [chore(release): bump the version to 1.4.5](https://github.com/L-at-nnes/qobuzdlx.web/commit/ecb1feba4ed6285624630abd843bf26183a26789) | 2026-12-22 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [docs(readme): describe the sample markers and the availab...](https://github.com/L-at-nnes/qobuzdlx.web/commit/b13f34005ecb21bbfb06ff71d097a1e1f10f475a) | 2026-12-22 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [test(web): expect the version of the test application in ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/c4ad32f6d12b5731747370843d45f8b9637dd9cb) | 2026-12-22 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(plugins): keep an album with 30-second samples from ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/f56632d9e15d708d94ceb5e418ab65befe55f0a0) | 2026-12-22 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(web): mark samples and count the available tracks of...](https://github.com/L-at-nnes/qobuzdlx.web/commit/6a8b2f1c91e69377b60102c02fd321a843570c76) | 2026-12-22 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [feat(web): tell in the track listings which tracks Qobuz ...](https://github.com/L-at-nnes/qobuzdlx.web/commit/c62a98e1ef5b81a012667cf4a409e2f0c4393dae) | 2026-12-22 |
+| [L-at-nnes/qobuzdlx.web](https://github.com/L-at-nnes/qobuzdlx.web) | [fix(web): name the version answer so clippy stops flaggin...](https://github.com/L-at-nnes/qobuzdlx.web/commit/a47c60858a6305237bdc16555067bd4a6d66c2d0) | 2026-12-22 |
 
 </div>
 <!-- recent_commits ends -->
